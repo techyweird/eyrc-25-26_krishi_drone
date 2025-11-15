@@ -1,0 +1,4 @@
+Detected marker IDs: [80, 85, 90, 95]
+
+Infected plant in Block 1: P1B
+Infected plant in Block 2: P2D
